@@ -1,15 +1,13 @@
-# Rozšírenie funkcionality spektrometra realizovaného pomocou web camery
+# Headis
 
 
-**Popis:** Nadviazať na prácu z minulého roku a v interakcii s odborníkmi v oblasti spektrometrického merania doplniť nové funkcie.
+**Popis:** Webová aplikácia na správu zápasov v športe Headis
 
-**Zadávateľ:** Peter Varga
-
-**Konzultácie:** Doc. Pavol Vojtek
+**Zadávateľ:** Mgr. Martin Dovičák, PhD
 
 **Tím:** Hájniková žena
 
 
 ## Zápis stretnutí:
 
-* 17.10.2018
+* [24.10.2018](https://github.com/TIS2018-FMFI/headis/wiki/Z%C3%A1pisnica-24.-okt%C3%B3bra-2018)

@@ -15,7 +15,7 @@ Návrh a rozdelenie issues.
 ## Výsledky stretnutia
 Rozdelenie UML diagramov a GUI, vytvorené issues k diagramom.
 
-[#8](headis/issues/8)
+[#8](TIS2018-FMFI/headis/issues/8)
 
 ## Naplánované úlohy
 Skontrolovanie návrhu (dátového modelu).

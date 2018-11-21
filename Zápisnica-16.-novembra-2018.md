@@ -15,7 +15,7 @@ Návrh a rozdelenie issues.
 ## Výsledky stretnutia
 Rozdelenie UML diagramov a GUI, vytvorené issues k diagramom.
 
-[State diagram](Issues/State diagram)
+[[State diagram|issues/State diagram]]
 
 ## Naplánované úlohy
 Skontrolovanie návrhu (dátového modelu).

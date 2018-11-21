@@ -16,7 +16,7 @@ Návrh a rozdelenie issues.
 Rozdelenie UML diagramov a GUI, vytvorené issues k diagramom.
 
 [Sequence diagram](../issues/9)
-{empty} +
+
 [State diagram](../issues/8)
 
 [Class diagram](../issues/7)

@@ -14,11 +14,8 @@ Návrh a rozdelenie issues.
 
 ## Výsledky stretnutia
 Rozdelenie UML diagramov a GUI, vytvorené issues k diagramom.
-
 [Sequence diagram](../issues/9)
-
 [State diagram](../issues/8)
-
 [Class diagram](../issues/7)
 
 [USECASE diagram](../issues/6)

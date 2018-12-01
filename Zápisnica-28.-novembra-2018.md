@@ -25,7 +25,7 @@ Tomáš Velich, Balázs Horváth, Matej Rychtárik, Marián Bagyanszký
 1. Úvod:
 Stretnutie prebehlo v akváriách.
 
-2.Kontrola minulotýždňových úloh:
+2. Kontrola minulotýždňových úloh:
 Kontrolovani sme migrácie, čo sme urobili. Balázs mal na starosti tabuľky
 challenges, matches, dates, sets, points. Marián mal comments, seasons, available_dates.
 Matej mal create_users, posts, password_resets.

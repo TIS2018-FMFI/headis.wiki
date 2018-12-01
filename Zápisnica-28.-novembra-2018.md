@@ -43,7 +43,7 @@ Tomáš overil, že aké požiadavky musí spĺnať server pre aplikáciu.
 Zistil, že server musí mať nainštalovaný composer, MySQL verziu 5.7,
 a Php verziu 7.2.12. 
 
-5. Záver
+5. Záver:
 Na záver sme si naplánovali stretnutia na sobotu o 17:30 a na budúci piatok o 12:30.
 
 ## Naplánované úlohy

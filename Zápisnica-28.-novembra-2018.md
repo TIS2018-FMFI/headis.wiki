@@ -26,15 +26,15 @@ Tomáš Velich, Balázs Horváth, Matej Rychtárik, Marián Bagyanszký
 Stretnutie prebehlo v akváriách.
 
 2. Kontrola minulotýždňových úloh:
-Kontrolovani sme migrácie, čo sme urobili. Balázs mal na starosti tabuľky
+Kontrolovali sme migrácie, čo sme urobili. Balázs mal na starosti tabuľky
 challenges, matches, dates, sets, points. Marián mal comments, seasons, available_dates.
 Matej mal create_users, posts, password_resets.		
 	
 3. Konzultácia databázového modelu:
 Spolu sme ešte raz kontrolovali databázový model, ktorý mal na starosti Matej. 
 Konzultovali sme, že v ktorých tabuľkách potrebujeme dátumy. V niektorých 
-prípadoch sme zistili, že vygenerovať automaticky stĺpcov updated_at a
-created_at v laravelu je zbytočné, kvôli tomu sme namiesto nich pridali jediný
+prípadoch sme zistili, že vygenerovať automaticky stĺpce updated_at a
+created_at v laraveli je zbytočné, kvôli tomu sme namiesto nich pridali jediný
 stĺpec date.
 Po konzultovaní Matej upravil v migráciách dátumy podľa databázového modelu.
 
@@ -54,4 +54,4 @@ points, seasons a available_dates.
 Na budúce stretnutie opýtať profesora pána Petroviča, či škola nemá náhodou servera,
 ktorá spĺňa naše požiadavky pre aplikáciu, alebo musíme to riešiť sami.
 
-Do budúceho stretnutia ktorý je s profesorom pánom Petrovičom, štyria dokončíme prvú verziu návrha.
+Do budúceho stretnutia ktoré je s profesorom pánom Petrovičom, štyria dokončíme prvú verziu návrha.

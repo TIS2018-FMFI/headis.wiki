@@ -28,9 +28,7 @@ Stretnutie prebehlo v akváriách.
 2. Kontrola minulotýždňových úloh:
 Kontrolovani sme migrácie, čo sme urobili. Balázs mal na starosti tabuľky
 challenges, matches, dates, sets, points. Marián mal comments, seasons, available_dates.
-Matej mal create_users, posts, password_resets.
-Tie Issues boli zatvárané:
-		
+Matej mal create_users, posts, password_resets.		
 	
 3. Konzultácia databázového modelu:
 Spolu sme ešte raz kontrolovali databázový model, ktorý mal na starosti Matej. 

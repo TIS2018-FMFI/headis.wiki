@@ -38,7 +38,6 @@ Konzultovali sme, že v ktorých tabuľkách potrebujeme dátumy. V niektorých
 prípadoch sme zistili, že vygenerovať automaticky stĺpcov updated_at a
 created_at v laravelu je zbytočné, kvôli tomu sme namiesto nich pridali jediný
 stĺpec date.
-
 Po konzultovaní Matej upravil v migráciách dátumy podľa databázového modelu.
 
 4. Overenie požiadaviek servera:

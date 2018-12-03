@@ -54,6 +54,7 @@ Otázka servera je riešená.
 	Komponent diagram - má na starosti Tomáš. 
 
    Otvorili sme issues pre tieto úlohy a priraďovali sme prísluchajúcim členom tímu:
+
       [Vytvorenie návrhu](../issues/25)
 
       [Použité technológie](../issues/26)

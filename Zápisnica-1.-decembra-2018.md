@@ -27,38 +27,38 @@ Stretnutie prebehlo o 17:30.
 2. Kontrolovanie urobených úloh od 28. novembra 2018:
 Otázka servera je riešená.
 
-Máme vygenerované potrebné testovacie dáta. Tomáš vygeneroval dáta pre tabuľky Challenges,
-Matches. Matej mal na starosti dáta pre Users, Balázs vygeneroval testovacie dáta pre tabuľku
-Posts a Marián pre tabuľku Points. Po ich kontrolovaní sme nahrali všetko na Github.
+   Máme vygenerované potrebné testovacie dáta. Tomáš vygeneroval dáta pre tabuľky Challenges,
+   Matches. Matej mal na starosti dáta pre Users, Balázs vygeneroval testovacie dáta pre tabuľku
+   Posts a Marián pre tabuľku Points. Po ich kontrolovaní sme nahrali všetko na Github.
 	
 	
 3. Rozdelenie úloh:
-Rozdelili sme úlohy, kto čo bude dorobiť, aby sme mohli skompletizovať návrh.
-Použité technológie:
+   Rozdelili sme úlohy, kto čo bude dorobiť, aby sme mohli skompletizovať návrh.
+   Použité technológie:
 	Balázs bude mať na starosti podkategórie: Laravel, Javascript a jeho podkategórie.
 	Marián má na starosti: HTML/CSS, PHP, CKEditor.
-Dorobiť GUI:
+   Dorobiť GUI:
 	Zápas GUI - Tomáš musí dorobiť GUI pre zápasov.
 	Prihlásenie/Registrácia GUI - Balázs vytvorí GUI pre prihlásenie a registráciu, Marián to bude 
 					kontrolovať.
 
-Spojenie používateľského rozhrania: 
+   Spojenie používateľského rozhrania: 
 	Balázs musí spojiť všetky používateľské rozhranie.
 
-Podrobný dátový model perzistentných údajov:
+   Podrobný dátový model perzistentných údajov:
 	Databázový model má na starosti Matej.
 
-Nakreslenie diagramov do PC formy:
+   Nakreslenie diagramov do PC formy:
 	State diagram - má na starosti Marián.
 	Class diagram - urobí Matej.
 	Komponent diagram - má na starosti Tomáš. 
 
-Otvorili sme issues pre tieto úlohy a priraďovali sme prísluchajúcim členom tímu:
+   Otvorili sme issues pre tieto úlohy a priraďovali sme prísluchajúcim členom tímu:
 	ISSUE CISLO
 
 4. Záver:
-Na záver sme si naplánovali deadline pre urobenie hore spomínaných úloh, do 3. decembra 2018
-(pondelok).
+   Na záver sme si naplánovali deadline pre urobenie hore spomínaných úloh, do 3. decembra 2018
+   (pondelok).
 
 ## Naplánované úlohy
 

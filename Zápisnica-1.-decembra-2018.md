@@ -55,13 +55,21 @@ Otázka servera je riešená.
 
    Otvorili sme issues pre tieto úlohy a priraďovali sme prísluchajúcim členom tímu:
       [Vytvorenie návrhu](../issues/25)
+
       [Použité technológie](../issues/26)
+
       [GUI - výzva a zápas](../issues/18)
+
       [Database model](../issues/13)
+
       [Spojenie používateľského rozhrania](../issues/27)
+
       [State diagram](../issues/8)
+
       [Class diagram](../issues/7)
+
       [Component diagram](../issues/10)
+
       [GUI - prihlásenie, registrácia](../issues/28)
 
 4. Záver:

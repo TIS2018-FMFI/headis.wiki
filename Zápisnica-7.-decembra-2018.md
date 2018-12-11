@@ -24,14 +24,15 @@ Tomáš Velich, Balázs Horváth, Matej Rychtárik, Marián Bagyanszký
 ## Výsledky stretnutia
 
 1. Úvod:
+
 Stretnutie prebehlo v akváriách.
 
-2. Rozdelenie úloh:
+2. Rozdelenie úloh
 
 Rozdelili sme úlohy pre implementáciu. Snažili sme ich rozdeliť rovnomerne, aby každý z nás mal rovnaký kus kódu na
 implementáciu.
 	
-3. Rozdelenie - Controller:
+3. Rozdelenie - Controller
 
 Controlleri sme rozdelili podľa toho, aké sú súvislosti medzi nimi.
 

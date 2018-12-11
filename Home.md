@@ -16,3 +16,4 @@
 * [16.11.2018](https://github.com/TIS2018-FMFI/headis/wiki/Z%C3%A1pisnica-16.-novembra-2018)
 * [21.11.2018](https://github.com/TIS2018-FMFI/headis/wiki/Z%C3%A1pisnica-21.-novembra-2018)
 * [28.11.2018](https://github.com/TIS2018-FMFI/headis/wiki/Z%C3%A1pisnica-28.-novembra-2018)
+* [01.12.2018](https://github.com/TIS2018-FMFI/headis/wiki/Z%C3%A1pisnica-1.-decembra-2018)

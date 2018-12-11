@@ -15,10 +15,10 @@ Tomáš Velich, Balázs Horváth, Matej Rychtárik, Marián Bagyanszký
 ## Agenda
 
 1. Úvod
-1. Kontrolovanie minulotýždňových úloh
-1. Konzultácia databázového modelu
-1. Overenie požiadaviek servera
-1. Záver
+2. Kontrolovanie minulotýždňových úloh
+3. Konzultácia databázového modelu
+4. Overenie požiadaviek servera
+5. Záver
 
 ## Výsledky stretnutia
 

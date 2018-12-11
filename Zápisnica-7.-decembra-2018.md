@@ -27,6 +27,7 @@ Tomáš Velich, Balázs Horváth, Matej Rychtárik, Marián Bagyanszký
 Stretnutie prebehlo v akváriách.
 
 2. Rozdelenie úloh:
+
 Rozdelili sme úlohy pre implementáciu. Snažili sme ich rozdeliť rovnomerne, aby každý z nás mal rovnaký kus kódu na
 implementáciu.
 	

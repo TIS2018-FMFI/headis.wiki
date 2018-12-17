@@ -18,3 +18,4 @@
 * [28.11.2018](https://github.com/TIS2018-FMFI/headis/wiki/Z%C3%A1pisnica-28.-novembra-2018)
 * [01.12.2018](https://github.com/TIS2018-FMFI/headis/wiki/Z%C3%A1pisnica-1.-decembra-2018)
 * [07.12.2018](https://github.com/TIS2018-FMFI/headis/wiki/Zápisnica-7.-decembra-2018)
+* [12.12.2018](https://github.com/TIS2018-FMFI/headis/wiki/Zápisnica-12.-decembra-2018)

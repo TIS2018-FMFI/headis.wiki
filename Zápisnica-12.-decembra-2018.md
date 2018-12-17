@@ -61,6 +61,6 @@ Na záver sme naplánovali stretnutie na budúci týždeň.
 
 ## Naplánované úlohy
 
-Budúci týždeň rozdelíme testovacie scenáre pre požiadavky, aby sme mali ich čím skôr hotoví.
+Budúci týždeň rozdelíme testovacie scenáre pre požiadavky, aby sme ich mali čím skôr hotový.
 
 Pokračujeme v implementácií rozdelených časti.

@@ -2,7 +2,7 @@
 
 **dátum:** 
 
-12.decembra 2018
+12. decembra 2018
 
 **čas:** 
 

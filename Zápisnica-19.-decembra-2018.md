@@ -50,15 +50,15 @@ Balázs - Challenge - [VIEW - challenge](../issues/37).
 
 Testovacie scenáre boli rozdelené nasledovne (Meno - číslo požiadavky):
 
-Matej - 3. 12. 14. 16. 17. 18. 19. 21. 11. - OTVORIM NA TIE ISSUE
+Matej - 3. 12. 14. 16. 17. 18. 19. 21. 11.
 Tomas - 1. 2. 13. 22. 11. 15.
 Balazs - 4. 5. 6. 11. 7.
 Marian - 8. 9. 10. 11. 20.
 
-[Testovacie scenáre](../issues/49)
-
 11 - e-mailové notifikácie - každí z nás testuje, lebo vo všetkých rozdelených častiach budeme
 ju používať a každí testuje na svoju časť, zahrňuje testovací scenár s ktorou súvisí.
+
+[Testovacie scenáre](../issues/49)
 
 3. Záver
 
